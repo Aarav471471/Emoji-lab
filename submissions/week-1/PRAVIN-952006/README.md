@@ -40,3 +40,19 @@ Meh (optional): 3 marks (2 round eye dots and 1 flat horizontal line) — keepin
 
 https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=35-3&t=Ioa6vNKaJ6GCos4N-1
 
+
+---
+
+# Proportion Lock — Day 05 (`@PRAVIN-952006`)
+
+![Proportion Lock — Day 05](./day-05/day05.png)
+
+Eye gap: 96px centre to centre, locked at the same horizontal height on both faces.
+Mouth position: Centered horizontally below the eyes at the same vertical baseline on both faces.
+Angry: Added two short downward-inward angled brow lines above the locked eyes and changed the mouth into a tight downward frown.
+Surprised: Kept the exact same locked eyes and glossy lighting, and replaced the mouth with a centered open "o" circle.
+Component: The pair of eyes, reused across both faces so the eye spacing and height stay identical.
+
+## Day 5 Figma Link
+
+https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=0-1&t=FHjbbAXQfK89HWfP-1
