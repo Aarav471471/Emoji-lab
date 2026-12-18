@@ -25,3 +25,18 @@ Unique feature: Two round ears on top — it reminds me of a cartoon character I
 ## Day 2 Figma Link
 
 https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=18-3&t=dezOoDGtn65CxV4Z-1
+
+---
+
+# Two Dots and a Line — Day 03 (`@PRAVIN-952006`)
+
+![Two Dots and a Line — Day 03](./day-03/day03.png)
+
+Happy: 3 marks (2 round eye dots and 1 upward smile curve) — the upward curve with rounded caps does the most work and immediately gives it a warm mood.
+Sad: 3 marks (2 round eye dots and 1 downward frown curve) — flipping the same curve downward and sitting it slightly lower shifts the whole expression to sad.
+Meh (optional): 3 marks (2 round eye dots and 1 flat horizontal line) — keeping the line completely straight and centered removes any tilt so it feels totally neutral.
+
+## Day 3 Figma Link
+
+https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=35-3&t=Ioa6vNKaJ6GCos4N-1
+
