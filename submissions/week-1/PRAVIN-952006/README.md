@@ -40,3 +40,18 @@ Meh (optional): 3 marks (2 round eye dots and 1 flat horizontal line) — keepin
 
 https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=35-3&t=Ioa6vNKaJ6GCos4N-1
 
+
+---
+
+# Palette & Glow — Day 04 (`@PRAVIN-952006`)
+
+![Palette & Glow — Day 04](./day-04/day04.png)
+
+Palette: #B89BFF (base lavender), #6C47C4 (deep purple shadow), #F7F2FF (soft highlight), #23193B (eyes & mouth), #FF8EC7 (accent pink)
+Light direction: Top-left
+Highlight: Soft radial lavender-white glow placed near the top-left of the forehead so it blends smoothly with the purple base instead of looking harsh.
+Shadow: Deep purple inner shadow (#6C47C4) pushed toward the bottom-right with a soft blur so the rounded square head and ears feel round and squishy.
+
+## Day 4 Figma Link
+
+https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=0-1&t=FHjbbAXQfK89HWfP-1
