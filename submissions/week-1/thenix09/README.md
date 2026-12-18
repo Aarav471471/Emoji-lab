@@ -31,25 +31,25 @@ Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---t
 
 
 
-\## Day 4 - Palette \& Glow
+\## Day 4 — Palette \& Glow
 
 
 
-\*\*Palette:\*\* #FFF3B0, #E9A52B, #FFF8DC, #B87516, #F9D76A
+Palette: #FFF3B0, #E9A52B, #FFF8DC, #B87516, #F9D76A
 
 
 
-\*\*Light direction:\*\* Top left.
+Light direction: Top-left.
 
 
 
-\*\*Highlight:\*\* A light cream oval on the top-left gives the face a shiny look.
+Highlight: A light cream oval on the top-left gives the face a shiny look.
 
 
 
-\*\*Shadow:\*\* a soft orange brown inner shadow on the bottom right with 24px blur adds depth to the face.
+Shadow: A soft orange-brown inner shadow with 24px blur adds depth.
 
 
 
-\*\*Figma Link:\*\* https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=38-37
+Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=38-37
 
