@@ -52,4 +52,19 @@ Shadow: A soft orange-brown inner shadow with 24px blur adds depth.
 
 
 Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=38-37
+\## Day 6 - Shape Shifters Submission
+
+
+
+Character name: Senju
+
+Bio: cutie 
+
+One job: get annoyed when someone 
+
+&#x20;                  irritaties me.
+
+
+
+Figma link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=55-91\&t=xOnGBjGPWpeDz7Kh-1
 
