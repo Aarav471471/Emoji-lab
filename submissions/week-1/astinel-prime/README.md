@@ -13,4 +13,17 @@ Happy: 3 marks used and the curve mark signifying smile does the most work
 Sad: 3 marks and again the curve does most conveying the sadness
 Meh (optional): mehhhhhh (:
 
+Day-4
+Palette: I put my own names there 1.Base Yellow(FFDE34) 2.Gradient Orange(FFC234) 3.Hornacis Crimson(891E1E) 4.Abyss Black(000000) 5.Beamy White(FCF5C1)
+Light direction: Bottom-right
+Highlight: Pale cream(my given name- Beamy White) on the bottom-right, creating a glossy contrast.
+Shadow: Soft orange-golden shading along the top and upper-right edges, suggesting light falling from the bottom-right.
+
+Day-5
+Eye gap: 204px
+Mouth position: 2185 px 95px below center i.e. eyeline
+Angry: Straightened eyebrows and down side mouth
+Surprised: Titled eyebrows and open circular mouth
+Component: Eyes
+
 Link- https://www.figma.com/design/zzaoWIQOkCAZUUHIifQ7gq/Untitled?node-id=0-1&p=f&t=agS7WIe0FCAXmiN0-0
