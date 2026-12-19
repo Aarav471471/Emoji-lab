@@ -18,3 +18,11 @@ Sad: 3 marks are used here too, 2 Dots and 1 curve and the curve gives the life 
 Meh : When i tried even small shifts in the curve of the line i realized that it changes the expression of the emoji any way i go, hence the straight line for the mouth standed perfect for a "meh"  
 
 **Figma Link : https://www.figma.com/design/v1yW1iQO5ywQIhUEbtVW24/OpenCode-Tasks?node-id=0-1&t=jeVaJVxPoXy6S3dO-1**  
+
+**Day-04**
+Palette: Golden Yellow #FFCC00, Slightly darker Yellow #E6B800, Soft Butter Yellow #FFE88A with feature colours, Pure Red #FF0000, Jet Black #000000.  
+Light direction: The Light come from the top left with an angle of 45°.  
+Highlight: The highlight is of buttery yellow placed at the exact light point of the emoji, i choose this colour as it sits in with lesser contrast to blend in easily and enough to show the highlighting effect.  
+Shadow: Shadow sits in the right bottom of the emoji, i softened it more by increasing the spread and blurs.  
+
+**Figma Link : https://www.figma.com/design/v1yW1iQO5ywQIhUEbtVW24/OpenCode-Tasks?node-id=0-1&t=jeVaJVxPoXy6S3dO-1**  
