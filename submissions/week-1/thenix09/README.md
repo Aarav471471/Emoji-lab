@@ -31,6 +31,31 @@ Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---t
 
 
 
+\## Day 5 — Proportion Lock
+
+
+
+Eye gap: Same centre-to-centre spacing on both faces.
+
+
+
+Mouth position: Fixed at the lower centre of the face.
+
+
+
+Angry: Added slanted eyebrows and a downward-curved mouth.
+
+
+
+Surprised: Added raised eyebrows and an oval mouth.
+
+
+
+Component: Created a reusable eye pair component.
+
+
+
+Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09
 \## Day 4 — Palette \& Glow
 
 
