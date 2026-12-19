@@ -19,4 +19,11 @@ Light direction: Bottom-right
 Highlight: Pale cream(my given name- Beamy White) on the bottom-right, creating a glossy contrast.
 Shadow: Soft orange-golden shading along the top and upper-right edges, suggesting light falling from the bottom-right.
 
+Day-5
+Eye gap: 204px
+Mouth position: 2185 px 95px below center i.e. eyeline
+Angry: Straightened eyebrows and down side mouth
+Surprised: Titled eyebrows and open circular mouth
+Component: Eyes
+
 Link- https://www.figma.com/design/zzaoWIQOkCAZUUHIifQ7gq/Untitled?node-id=0-1&p=f&t=agS7WIe0FCAXmiN0-0
