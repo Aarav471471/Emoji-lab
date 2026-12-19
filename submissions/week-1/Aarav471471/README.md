@@ -23,3 +23,11 @@ Light direction: top-left
 Highlight: soft cream #FFF9E8 tilted oval and small shine dot on the top-left with a slight blur so it looks glossy without looking harsh
 Shadow: warm amber #C97A16 inner shadow along the bottom-right softened with blur so the face feels round instead of muddy
 Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=0-1&t=C2rV6rsus0ElGUyZ-1
+
+## Day 5 - Proportion Lock
+Eye gap: 112px centre to centre across all four 512x512 faces
+Mouth position: centered around 301px vertically below the eye line so it sits in the same spot on every expression
+Angry: added slanted eyebrows angled down toward the middle and turned the mouth into a tight downward curve
+Surprised: raised two arched eyebrows above the eyes and swapped the mouth for a small open o shape
+Component: turned the pair of eyes into a reusable component so every expression uses the exact same eye spacing and height
+Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=52-22&t=uvOjm3VjONq5QNJQ-1
