@@ -19,3 +19,11 @@ https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node
 
 **Figma link:**
 https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=18-60&t=GjiJjgR4XngEiR53-1
+
+## Day 3 — Two Dots and a Line
+
+Happy: 3 marks. The upward-curving smile makes the face look happy.
+
+Sad: 3 marks. The downward-curving mouth makes the face look sad.
+
+Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=29-36&t=hXKYVt6R6gD36TUx-1

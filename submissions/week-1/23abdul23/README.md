@@ -13,6 +13,11 @@ Unique feature: so i added more basic shapes like ellipse , circle, and triangle
 
 the characters i have come up with are A french architect, A samurai, A toad, a Anime character and a Schemy Alien with sun glasses.
 
+Day 03
+
+Happy: 3 marks, the smile has done the most work, (1 marks if we consider my trangle alien wearing glasses, i only draw the smile for that)
+Sad: 3 marks , the line mark for the sad smile did the work 
+Meh : Samurai has the men face, basically invert the smile and it might do the job
 
 
 FIGMA : https://www.figma.com/design/7UWhYbyYy6LYOfkXEMmJjY/Emoji?node-id=2001-44&t=pn3tYbGhlrTjCI72-0
