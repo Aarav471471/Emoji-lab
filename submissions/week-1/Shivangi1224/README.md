@@ -49,6 +49,19 @@ Figma Link: [View Figma Design](https://www.figma.com/design/22nU6k9XlF5DV00ormd
 
 Figma Link: [View Figma Design](https://www.figma.com/design/22nU6k9XlF5DV00ormdNTS/OpenCode?node-id=0-1&t=6ypZ6FsTJfsOu4Ej-1)
 
+---
+
+# Proportion Lock! Day 05
+
+![Proportion Lock](./day-05/day05.png)
+
+- **Eye gap:** 139px centre to centre (locked across all frames using ruler guides and a reusable eye component).
+- **Mouth position:** Locked horizontally at 126px below the eye line on the lower third of the face so every expression sits at the exact same vertical height.
+- **Angry:** Added sharp downward-angled eyebrows pulled toward the center and flipped the mouth into a tight downward frown.
+- **Surprised:** Lifted the curved eyebrows higher on the forehead and changed the mouth into a small solid oval "o" at the locked mouth height.
+- **Component:** Turned the pair of eyes into a Figma component so all three faces share the exact same eye size and spacing.
+
+Figma Link: [View Figma Design](https://figma.com)
 # Shape Speaks! Day 01
 
 ![Shape Emotion Faces](./day-01/day01.png)
