@@ -1,0 +1,17 @@
+# Emoji Lab — kumarilakshita
+
+## Day 1 — Shape Speaks
+
+Circle: friendly, soft and easy to approach.
+Square: stable, reliable, a little serious.
+Triangle: energetic, sharp and ready to move.
+
+**Figma (Day 1):** <paste your Figma link here>
+
+## Day 2 — The Silhouette Test
+
+Silhouette test: yes, I could tell all three apart instantly — the circle reads soft, the square blocky and the triangle pointy. The square was the strongest silhouette because its outline is the most distinct.
+Base character: circle — it felt the friendliest and most approachable.
+Unique feature: two round ears on top of the head — it makes the character look alert and curious, like a small creature that just woke up.
+
+**Figma (Day 2):** https://www.figma.com/design/WV3GOfYmTeUwTpmUbKJEq5/Day-02-%E2%80%94-The-Silhouette-Test?node-id=0-1&t=97IhxYUvNrSYwjZw-1
