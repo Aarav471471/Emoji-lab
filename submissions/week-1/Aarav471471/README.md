@@ -31,3 +31,9 @@ Angry: added slanted eyebrows angled down toward the middle and turned the mouth
 Surprised: raised two arched eyebrows above the eyes and swapped the mouth for a small open o shape
 Component: turned the pair of eyes into a reusable component so every expression uses the exact same eye spacing and height
 Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=52-22&t=uvOjm3VjONq5QNJQ-1
+
+## Day 6 - Clarity: One Face, One Job
+Character name: Miso
+Bio: I check every jar. Tasting counts as work.
+One job: Honey jar inspector
+Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=0-1&t=p7OJjFiq9qYdRRoG-1
