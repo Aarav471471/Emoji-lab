@@ -31,5 +31,10 @@ Character Name: Proffesor Rumbledor
 Bio: I’m IIITA’s most annoying professor but also the coolest
 One job: The wink is the best expression as it makes his annoying persona even more clearer 
 
+Day-7
+Hardest expression to shrink: All were hard to shrink due to the width of lines which remained same but wink was most messed up
+What broke at 16px: Actually the effects and width I had set didn't scaled down so that broke the eyes, eyebrows and the mouth. Along with that the effects also didn't vhanged and thus the blur and highlight changed considerably the emojis considerably.
+What I changed: I scaled down every width by approx 8 times. Width 8-> 1 for 32 px and halved it furthur for 16 px.
+similarly scaled down the the blur effects as well.
 
 Link- https://www.figma.com/design/zzaoWIQOkCAZUUHIifQ7gq/Untitled?node-id=0-1&p=f&t=agS7WIe0FCAXmiN0-0
