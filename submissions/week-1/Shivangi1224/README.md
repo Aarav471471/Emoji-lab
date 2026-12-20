@@ -76,3 +76,29 @@ Figma Link: [View Figma Design](https://figma.com)
 Figma link: [View Figma Design](https://www.figma.com/design/22nU6k9XlF5DV00ormdNTS/OpenCode?node-id=0-1&t=i0CXOuFjaHkxNt9o-1)
 
 ---
+
+# Shape Shifters - Side Quest! Day 07
+
+![Shape Shifters - Side Quest](./day-07/preview.png)
+
+### What Broke & What I Fixed (100% Zoom Test)
+
+- **Base (Devil Smile):**
+  - **32×32 px:** Read clearly as-is; kept the exact same design in both Before and After.
+  - **16×16 px:** The smile became too faint and the eyebrows mixed into the eyes. I thickened the smile stroke, enlarged the eyes into solid 2×2 pixel blocks, lifted the eyebrows slightly, and removed the blurry forehead highlight.
+- **Expression 1 (Sad / Frown):**
+  - **32×32 px:** Read clearly as-is; kept the exact same design in both Before and After.
+  - **16×16 px:** The frown looked too faint and mixed into the face. I darkened the frown, increased its stroke weight, shifted the eyes slightly downward, and lifted the eyebrows upward so every feature is clearly visible.
+- **Expression 2 (Winking / Buck-Teeth):**
+  - **32×32 px:** Read clearly as-is; kept the exact same design in both Before and After.
+  - **16×16 px:** The winking eye and eyebrows turned into faint smudges. I thickened the winking eye curve, enlarged the open eye, lifted the eyebrows, also changed the colour of teeth from faint white to white.
+- **Expression 3 (Surprised / Shocked):**
+  - **32×32 px:** Read clearly as-is; kept the exact same design in both Before and After.
+  - **16×16 px:** The open "O" mouth shrank into a thin slit and the eyebrows touched the eyes. I enlarged the open mouth, balanced both eyes symmetrically, and lifted the arched eyebrows slightly for a clean red gap above the eyes.
+- **Expression 4 (Happy / Laughing):**
+  - **32×32 px:** Read clearly as-is; kept the exact same design in both Before and After.
+  - **16×16 px:** The curved laughing eyes completely faded into the red face. I thickened and darkened the eye curves and refined the open laughing mouth so the expression reads clearly at 100% zoom.
+
+Figma Link: [View Figma Design](https://www.figma.com/design/22nU6k9XlF5DV00ormdNTS/OpenCode?node-id=0-1&t=lXkzzTKdmuqwI5Fa-1)
+
+---
