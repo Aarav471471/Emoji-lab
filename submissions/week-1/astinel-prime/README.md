@@ -26,4 +26,10 @@ Angry: Straightened eyebrows and down side mouth
 Surprised: Titled eyebrows and open circular mouth
 Component: Eyes
 
+Day-6
+Character Name: Proffesor Rumbledor
+Bio: I’m IIITA’s most annoying professor but also the coolest
+One job: The wink is the best expression as it makes his annoying persona even more clearer 
+
+
 Link- https://www.figma.com/design/zzaoWIQOkCAZUUHIifQ7gq/Untitled?node-id=0-1&p=f&t=agS7WIe0FCAXmiN0-0
