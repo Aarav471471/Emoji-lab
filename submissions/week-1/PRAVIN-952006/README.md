@@ -56,3 +56,17 @@ Component: The pair of eyes, reused across both faces so the eye spacing and hei
 ## Day 5 Figma Link
 
 https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=0-1&t=FHjbbAXQfK89HWfP-1
+
+---
+
+# Shape Shifters Side Quest — Day 07 (`@PRAVIN-952006`)
+
+![Shape Shifters Side Quest — Day 07](./day-07/preview.png)
+
+Hardest expression to shrink: Sleeping (because of those zzz)
+What broke at 16px: Sleeping zzz got tiny
+What I changed: nothing, it held up
+
+## Day 7 Figma Link
+
+https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=68-224&t=oz7fuZujZ5PxWuOI-1
