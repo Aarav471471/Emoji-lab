@@ -73,3 +73,17 @@ Component: The pair of eyes, reused across both faces so the eye spacing and hei
 ## Day 5 Figma Link
 
 https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=0-1&t=FHjbbAXQfK89HWfP-1
+
+---
+
+# Shape Shifters Submission — Day 06 (`@PRAVIN-952006`)
+
+![Shape Shifters Submission — Day 06](./day-06/preview.png)
+
+Character name: Squizy
+Bio: im cute little creature
+One job: Satisfied (3rd one) - peace!
+
+## Day 6 Figma Link
+
+https://www.figma.com/design/ak8ZWw6hmuzXrzNk1Ljoce/Untitled?node-id=68-224&t=oz7fuZujZ5PxWuOI-1
