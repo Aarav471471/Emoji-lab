@@ -37,3 +37,9 @@ Character name: Miso
 Bio: I check every jar. Tasting counts as work.
 One job: Honey jar inspector
 Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=0-1&t=p7OJjFiq9qYdRRoG-1
+
+## Day 7 - The 16px Gauntlet
+Hardest expression to shrink: Sleepy because the closed eye curves and small mouth almost faded into the yellow face at 16px
+What broke at 16px: the thin eye lines on Sleepy and the blush and small smile on Bashful got hard to see while the brows on Angry and Surprised looked faint
+What I changed: thickened the eyes, brows, and mouths on the after versions and made the blush on Bashful clearer so all five faces read well at 32px and 16px
+Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=89-16&t=L0NAXMan8vU2HhvI-1
