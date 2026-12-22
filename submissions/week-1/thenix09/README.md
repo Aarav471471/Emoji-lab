@@ -7,7 +7,8 @@ Square: Feels stable, serious and reliable.
 Triangle: Feels energetic, sharp and dynamic.
 
 ## Figma Link
-https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=0-1&t=96eNRD7eIEXiqZiE-1
+
+https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=0-1\&t=96eNRD7eIEXiqZiE-1
 
 ## Day 2 - The Silhouette Test
 
@@ -18,7 +19,7 @@ https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node
 **Unique feature:** I added two pointed cat ears to give the character a playful and recognizable identity, even as a completely black silhouette.
 
 **Figma link:**
-https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=18-60&t=GjiJjgR4XngEiR53-1
+https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=18-60\&t=GjiJjgR4XngEiR53-1
 
 ## Day 3 — Two Dots and a Line
 
@@ -26,4 +27,69 @@ Happy: 3 marks. The upward-curving smile makes the face look happy.
 
 Sad: 3 marks. The downward-curving mouth makes the face look sad.
 
-Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=29-36&t=hXKYVt6R6gD36TUx-1
+Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=29-36\&t=hXKYVt6R6gD36TUx-1
+
+
+
+\## Day 5 — Proportion Lock
+
+
+
+Eye gap: Same centre-to-centre spacing on both faces.
+
+
+
+Mouth position: Fixed at the lower centre of the face.
+
+
+
+Angry: Added slanted eyebrows and a downward-curved mouth.
+
+
+
+Surprised: Added raised eyebrows and an oval mouth.
+
+
+
+Component: Created a reusable eye pair component.
+
+
+
+Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09
+\## Day 4 — Palette \& Glow
+
+
+
+Palette: #FFF3B0, #E9A52B, #FFF8DC, #B87516, #F9D76A
+
+
+
+Light direction: Top-left.
+
+
+
+Highlight: A light cream oval on the top-left gives the face a shiny look.
+
+
+
+Shadow: A soft orange-brown inner shadow with 24px blur adds depth.
+
+
+
+Figma Link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=38-37
+\## Day 6 - Shape Shifters Submission
+
+
+
+Character name: Senju
+
+Bio: cutie 
+
+One job: get annoyed when someone 
+
+&#x20;                  irritaties me.
+
+
+
+Figma link: https://www.figma.com/design/qXyRS4fOpFN3wj8KGHpJD9/Shape-Speaks---thenix09?node-id=55-91\&t=xOnGBjGPWpeDz7Kh-1
+
