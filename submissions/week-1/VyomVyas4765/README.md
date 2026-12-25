@@ -8,11 +8,10 @@ Triangle: feels sharp and energetic.
 
 Figma: https://www.figma.com/design/eyTczfS0oSieC2SpuLE6DA/EmojiLabOC?node-id=0-1
 
-## Day 4: Palette & Glow
+## Day 2: The Silhouette Test
 
-Palette: #FFCC00 (base), #E89600 (shadow), #FFF6CC (highlight), #1B1D23 (face and outline), #5FB84A (leaves)  
-Light direction: top-left  
-Highlight: cream (#FFF6CC), at the top-left where the light hits. I used cream because pure white can look harsh on yellow.  
-Shadow: orange (#E89600), along the bottom-right edge. It's an inner shadow with a blur of 36, so it fades into the yellow.
+Silhouette test: yes, I could tell all three apart. The triangle was the strongest because of its points.  
+Base character: the circle, because it feels the friendliest and leaves the most room for expressions.  
+Unique feature: a small sprout with two uneven leaves. It makes the character look like something that's still growing.
 
-Figma: https://www.figma.com/design/eyTczfS0oSieC2SpuLE6DA/EmojiLabOC?node-id=25-7
+Figma: https://www.figma.com/design/eyTczfS0oSieC2SpuLE6DA/EmojiLabOC?node-id=14-2
