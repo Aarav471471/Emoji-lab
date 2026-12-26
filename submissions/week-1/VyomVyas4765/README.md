@@ -24,3 +24,10 @@ Highlight: cream (#FFF6CC), at the top-left where the light hits. I used cream b
 Shadow: orange (#E89600), along the bottom-right edge. It's an inner shadow with a blur of 36, so it fades into the yellow.
 
 Figma: https://www.figma.com/design/eyTczfS0oSieC2SpuLE6DA/EmojiLabOC?node-id=25-7
+## Day 3: Two Dots and a Line
+
+Happy: 3 marks, two dots and a curve. The curve does the most work, because the eyes are the same on every face.  
+Sad: 3 marks, the same two dots with the curve flipped. The mouth does the most work again, and I moved it slightly lower so it feels heavier.  
+Meh (optional): 3 marks, two dots and a straight line. With no curve at all, there's nothing to read as happy or sad.
+
+Figma: https://www.figma.com/design/eyTczfS0oSieC2SpuLE6DA/EmojiLabOC?node-id=18-2

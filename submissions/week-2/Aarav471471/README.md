@@ -1,0 +1,7 @@
+## Day 9 - Eyebrow Olympics
+Pair 1: Angry and Surprised left face glares with angled down brows while right face raises arched brows wide
+Pair 2: Worried and Bored left face tilts inner brows up nervously while right face flattens brows over half closed eyes
+Hardest brow to get right: Worried. I replaced the curved brows with two short lines that rise toward the center, so the face reads as worried rather than angry without changing the smile.
+
+Variants: I made four eye variants: Angry, Surprised, Worried, and Bored.
+Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=0-1&t=qcxhmnFz7rSDHUpS-1
