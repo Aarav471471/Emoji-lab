@@ -115,3 +115,16 @@ Figma Link: [View Figma Design](https://www.figma.com/design/22nU6k9XlF5DV00ormd
 Figma link: [View Figma Design](https://www.figma.com/design/22nU6k9XlF5DV00ormdNTS/OpenCode?node-id=0-1&t=PmuzhgKwaQWUyinE-1)
 
 ---
+
+# Mouthful Modularity! Day 10
+
+![Mouthful Modularity](./day-10/day10.png)
+
+- **Mouths**: 7 (`smile`, `frown`, `gasp`, `nerdy`, `laugh`, `scream`, `flat`).
+- **Contradiction 1**: **Smiling through Pain** — the worried brows look stressed out, while the closed `smile` tries to act like nothing is wrong.
+- **Contradiction 2**: **Unbothered Yet Totally Clueless** — the closed eyes look relaxed, while the `nerdy` buck teeth make it look clueless.
+- **Surprise combo**: Mixing the closed eyes with the `nerdy` buck teeth worked way better than expected and turned a calm face into a goofy one (also tried sad brows with `laugh` for **Laughing Away The Tears**).
+
+**Figma link**: [View Figma Design](https://www.figma.com/design/22nU6k9XlF5DV00ormdNTS/OpenCode?node-id=0-1&t=y0pJtXxACaZov23l-1)
+
+---
