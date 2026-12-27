@@ -34,5 +34,3 @@ Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=0-1\
 
 
 Figma link: https://www.figma.com/design/uJT8OOB5ZjGjdTEIYFM3uM/Untitled?node-id=0-1&t=YBuNUSPIiVgLiVk7-1
-
-AI-assisted trial prepared with Jatin's assistance.
