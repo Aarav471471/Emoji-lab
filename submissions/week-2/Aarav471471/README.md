@@ -21,14 +21,13 @@ Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=0-1\
 
 
 
-\- Accessory 1 (Sunglasses): \[Describe its personality]
+\- Accessory 1 (Sunglasses): Cool, confident and relaxed personality.
 
-\- Accessory 2 (Festive hat): \[Describe its mood]
+\- Accessory 2 (Festive hat): Cheerful, playful and ready to celebrate.
 
-\- Accessory 3 (Flower): \[Describe its effect on Miso]
+\- Accessory 3 (Flower): Soft, gentle and charming personality.
 
 \- Festive one: Festive hat
 
-
-
 Figma link: https://www.figma.com/design/OU9tc7npa0xfWSK22udiG3/accessories?node-id=0-1\&t=LcTzIUCx2kRLjOux-1
+
