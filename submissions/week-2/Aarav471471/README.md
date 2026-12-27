@@ -17,17 +17,17 @@ Figma: https://www.figma.com/design/GObaF3aqE6BT2x2CGzyE7I/Untitled?node-id=0-1\
 
 
 
-\## Day 13 — Accessory Drawer
+## Day 13 — Accessory Drawer
 
 
 
-\- Accessory 1 (Sunglasses): Cool, confident and relaxed personality.
+- Accessory 1 (Sunglasses): Cool, confident and relaxed personality.
 
-\- Accessory 2 (Festive hat): Cheerful, playful and ready to celebrate.
+- Accessory 2 (Festive hat): Cheerful, playful and ready to celebrate.
 
-\- Accessory 3 (Flower): Soft, gentle and charming personality.
+- Accessory 3 (Flower): Soft, gentle and charming personality.
 
-\- Festive one: Festive hat
+- Festive one: Festive hat
 
-Figma link: https://www.figma.com/design/OU9tc7npa0xfWSK22udiG3/accessories?node-id=0-1\&t=LcTzIUCx2kRLjOux-1
+Figma link: https://www.figma.com/design/OU9tc7npa0xfWSK22udiG3/accessories?node-id=0-1&t=LcTzIUCx2kRLjOux-1
 
